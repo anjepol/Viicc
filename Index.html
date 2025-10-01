@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo Josean Log</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Kalam:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #F4F1E9; /* Un tono crema/hueso */
+            color: #4A4A4A;
+        }
+        .font-handwriting {
+            font-family: 'Kalam', cursive;
+        }
+        /* Colores inspirados en su estética */
+        .bg-primary { background-color: #F4F1E9; }
+        .bg-secondary { background-color: #D3C4B3; }
+        .bg-accent { background-color: #8C9A8E; }
+        .text-accent { color: #5E695E; }
+        .text-dark { color: #4A4A4A; }
+
+        .btn-custom {
+            transition: all 0.3s ease;
+        }
+        .btn-custom:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Animación suave para la aparición de secciones */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 0.8s forwards;
+        }
+        
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        section {
+            scroll-margin-top: 80px; /* Ajuste para el anclaje de la navegación */
+        }
+        
+        /* Contenedor responsivo para videos de YouTube (CORRECCIÓN) */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            width: 100%;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="bg-primary">
+
+    <!-- Header y Navegación -->
+    <header class="bg-secondary/80 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-handwriting font-bold text-accent">Josean Log</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="#about" class="text-dark hover:text-accent transition">Sobre mí</a>
+                <a href="#music" class="text-dark hover:text-accent transition">Música</a>
+                <a href="#activities" class="text-dark hover:text-accent transition">Actividades</a>
+            </div>
+            <!-- Menú móvil -->
+             <div class="md:hidden">
+                <button id="menu-btn" class="text-dark focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Menú desplegable móvil -->
+        <div id="mobile-menu" class="md:hidden hidden bg-secondary/90">
+            <a href="#about" class="block py-2 px-4 text-sm text-dark hover:bg-accent hover:text-white">Sobre mí</a>
+            <a href="#music" class="block py-2 px-4 text-sm text-dark hover:bg-accent hover:text-white">Música</a>
+            <a href="#activities" class="block py-2 px-4 text-sm text-dark hover:bg-accent hover:text-white">Actividades</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 py-12">
+
+        <!-- Hero Section -->
+        <section class="text-center my-16 fade-in">
+            <!-- IMAGEN CORREGIDA: Usando un placeholder diferente. Reemplaza la URL en 'src' por una imagen real de Josean Log -->
+            <img src="https://picsum.photos/seed/joseanlog/150/150" alt="Ilustración de Josean Log" class="w-36 h-36 mx-auto rounded-full shadow-lg border-4 border-white object-cover">
+            <h1 class="text-4xl md:text-6xl font-handwriting text-accent mt-6">Un viaje por el universo de Josean Log</h1>
+            <p class="mt-4 text-lg text-dark max-w-2xl mx-auto">"Hacer canciones para encontrarse en el camino."</p>
+        </section>
+
+        <!-- Sección Sobre Mí -->
+        <section id="about" class="my-24 fade-in" style="animation-delay: 0.2s;">
+            <h2 class="text-3xl font-bold text-center mb-10 text-accent font-handwriting">Un cantautor de corazón</h2>
+            <div class="flex flex-col md:flex-row items-center gap-10 bg-white p-8 rounded-xl shadow-md">
+                <!-- IMAGEN CORREGIDA: Usando un placeholder diferente. Reemplaza la URL en 'src' por una imagen real de Josean Log -->
+                <img src="https://picsum.photos/seed/jlconcert/600/400" alt="Josean Log en concierto" class="w-full md:w-1/3 rounded-lg object-cover">
+                <div class="text-dark">
+                    <p class="mb-4">
+                        Josean Log es un cantautor y músico originario de Cholula, Puebla, México. Su música se caracteriza por ser una fusión íntima de folk, pop y trova, con letras que exploran la cotidianidad, el amor, la nostalgia y la introspección. 
+                    </p>
+                    <p class="mb-4">
+                        Con su ukelele y guitarra como fieles compañeros, ha creado un sonido distintivo que él mismo denomina "pop progresivo". Sus canciones, a menudo melancólicas pero esperanzadoras, conectan profundamente con una audiencia que valora la autenticidad y la sensibilidad poética.
+                    </p>
+                    <p>
+                        Desde sus inicios en plataformas digitales, ha construido una sólida carrera independiente, destacando con álbumes como "Háblate de Mí" y "El Futuro No Es Mío", que lo han posicionado como una de las voces más importantes de la nueva canción de autor en Latinoamérica.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Música -->
+        <section id="music" class="my-24 fade-in" style="animation-delay: 0.4s;">
+            <h2 class="text-3xl font-bold text-center mb-10 text-accent font-handwriting">Melodías para el alma</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Canción 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-md flex flex-col items-center text-center">
+                    <h3 class="text-xl font-bold mb-2 text-dark">Chachachá</h3>
+                    <p class="text-sm mb-4 text-gray-500">Del álbum "Háblate de Mí"</p>
+                    <!-- VIDEO CORREGIDO: Usando un contenedor responsivo -->
+                    <div class="video-container rounded-lg">
+                         <iframe src="https://www.youtube.com/embed/p8_p8j-J_DA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <!-- Canción 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-md flex flex-col items-center text-center">
+                    <h3 class="text-xl font-bold mb-2 text-dark">Beso</h3>
+                    <p class="text-sm mb-4 text-gray-500">Del álbum "Háblate de Mí"</p>
+                     <!-- VIDEO CORREGIDO: Usando un contenedor responsivo -->
+                     <div class="video-container rounded-lg">
+                         <iframe src="https://www.youtube.com/embed/Z0FB_a_P2js" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <!-- Canción 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-md flex flex-col items-center text-center">
+                    <h3 class="text-xl font-bold mb-2 text-dark">La Vida, La Vida</h3>
+                    <p class="text-sm mb-4 text-gray-500">Del álbum "El Futuro No Es Mío"</p>
+                    <!-- VIDEO CORREGIDO: Usando un contenedor responsivo -->
+                    <div class="video-container rounded-lg">
+                         <iframe src="https://www.youtube.com/embed/6iZiq_gy5o0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Actividades Interactivas -->
+        <section id="activities" class="my-24 fade-in" style="animation-delay: 0.6s;">
+            <h2 class="text-3xl font-bold text-center mb-10 text-accent font-handwriting">Juega con la música</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+                <!-- Actividad 1: Completa la letra -->
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-center mb-4 text-dark">Completa la Letra</h3>
+                    <div id="lyrics-quiz-container" class="text-center">
+                        <p class="text-lg italic mb-6" id="lyric-snippet">"Tírame un beso, ay, tírame un..."</p>
+                        <div id="options-container" class="grid grid-cols-2 gap-4">
+                            <!-- Opciones se generan aquí -->
+                        </div>
+                        <p id="feedback-lyrics" class="mt-4 h-6 font-bold"></p>
+                        <button id="next-lyric-btn" class="mt-4 bg-accent text-white py-2 px-6 rounded-full btn-custom">Siguiente</button>
+                    </div>
+                </div>
+
+                <!-- Actividad 2: Generador de Versos -->
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                     <h3 class="text-2xl font-bold text-center mb-4 text-dark">Generador de Versos</h3>
+                     <p class="text-center text-gray-600 mb-6">Crea un pequeño verso al estilo de Josean Log.</p>
+                     <div id="poem-container" class="bg-primary p-6 rounded-lg h-32 flex items-center justify-center text-center">
+                         <p id="poem-output" class="text-xl italic text-dark">Presiona el botón para empezar...</p>
+                     </div>
+                     <button id="generate-poem-btn" class="mt-6 w-full bg-accent text-white py-2 px-6 rounded-full btn-custom">Generar Verso</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary mt-16 py-6">
+        <div class="container mx-auto text-center text-dark">
+            <p>&copy; 2024 Universo Josean Log. Un sitio hecho por fans para fans.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica para el menú móvil
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Lógica para cerrar el menú al hacer clic en un enlace
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // --- LÓGICA DE ACTIVIDADES INTERACTIVAS ---
+
+        // Actividad 1: Completa la letra
+        const lyricsQuiz = {
+            questions: [
+                { lyric: "Tírame un beso, ay, tírame un...", options: ["gesto", "beso", "abrazo", "guiño"], answer: "beso" },
+                { lyric: "Cuando te muerdes el labio inferior, se asoma el...", options: ["cielo", "sol", "infierno", "mar"], answer: "infierno" },
+                { lyric: "Combustible para el corazón, un poco de...", options: ["amor", "café", "combustión", "canción"], answer: "combustión" },
+                { lyric: "La vida, la vida, no para, no...", options: ["sigue", "espera", "gira", "avisa"], answer: "espera" }
+            ],
+            currentQuestion: 0,
+            
+            loadQuestion: function() {
+                const q = this.questions[this.currentQuestion];
+                document.getElementById('lyric-snippet').textContent = `"${q.lyric}"`;
+                const optionsContainer = document.getElementById('options-container');
+                optionsContainer.innerHTML = '';
+                
+                // Mezclar opciones
+                const shuffledOptions = q.options.sort(() => Math.random() - 0.5);
+
+                shuffledOptions.forEach(option => {
+                    const button = document.createElement('button');
+                    button.textContent = option;
+                    button.classList.add('bg-secondary', 'text-dark', 'p-3', 'rounded-lg', 'hover:bg-accent', 'hover:text-white', 'transition', 'duration-200');
+                    button.onclick = () => this.checkAnswer(option);
+                    optionsContainer.appendChild(button);
+                });
+                document.getElementById('feedback-lyrics').textContent = '';
+            },
+
+            checkAnswer: function(selectedOption) {
+                const q = this.questions[this.currentQuestion];
+                const feedback = document.getElementById('feedback-lyrics');
+                const buttons = document.querySelectorAll('#options-container button');
+                buttons.forEach(button => button.disabled = true); // Deshabilitar botones
+
+                if (selectedOption === q.answer) {
+                    feedback.textContent = '¡Correcto!';
+                    feedback.classList.remove('text-red-500');
+                    feedback.classList.add('text-green-500');
+                } else {
+                    feedback.textContent = `Incorrecto. Era "${q.answer}"`;
+                    feedback.classList.remove('text-green-500');
+                    feedback.classList.add('text-red-500');
+                }
+            },
+
+            nextQuestion: function() {
+                this.currentQuestion = (this.currentQuestion + 1) % this.questions.length;
+                this.loadQuestion();
+                const buttons = document.querySelectorAll('#options-container button');
+                buttons.forEach(button => button.disabled = false); // Habilitar botones
+            }
+        };
+
+        document.getElementById('next-lyric-btn').addEventListener('click', () => lyricsQuiz.nextQuestion());
+        window.onload = () => {
+             lyricsQuiz.loadQuestion();
+        }
+
+
+        // Actividad 2: Generador de Versos
+        const poemGenerator = {
+            firstLines: [
+                "En el café de la esquina,",
+                "Con el ukelele en mano,",
+                "Si la tarde se hace gris,",
+                "Se me escapa un suspiro,",
+                "Colecciono atardeceres,"
+            ],
+            secondLines: [
+                "dibujo tu sonrisa en el vapor.",
+                "canto una canción para el verano.",
+                "pinto un sol con mi color.",
+                "y en el aire flota tu nombre.",
+                "para cuando no estés, mi amor."
+            ],
+
+            generate: function() {
+                const first = this.firstLines[Math.floor(Math.random() * this.firstLines.length)];
+                const second = this.secondLines[Math.floor(Math.random() * this.secondLines.length)];
+                const poemOutput = document.getElementById('poem-output');
+                poemOutput.innerHTML = `${first}<br>${second}`;
+            }
+        };
+        
+        document.getElementById('generate-poem-btn').addEventListener('click', () => poemGenerator.generate());
+
+        // Animación de aparición al hacer scroll
+        const faders = document.querySelectorAll('.fade-in');
+        const appearOptions = {
+            threshold: 0.2,
+            rootMargin: "0px 0px -100px 0px"
+        };
+        const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) {
+                    return;
+                } else {
+                    entry.target.style.animationPlayState = 'running';
+                    appearOnScroll.unobserve(entry.target);
+                }
+            });
+        }, appearOptions);
+
+        faders.forEach(fader => {
+            appearOnScroll.observe(fader);
+        });
+
+    </script>
+</body>
+</html>
+
+
